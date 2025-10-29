@@ -1,0 +1,113 @@
+/* ========== BASIC RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========== BODY ========== */
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #f4f8fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ========== HEADER ========== */
+header {
+    text-align: center;
+    background: linear-gradient(135deg, #d0eaff, #f5fbff);
+    padding: 40px 20px;
+    border-bottom: 3px solid #a7d8ff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+header h1 {
+    color: #004d99;
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1rem;
+    color: #333;
+}
+
+header img {
+    margin-top: 20px;
+    border-radius: 50%;
+    border: 3px solid #b3e0ff;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* ========== SECTIONS ========== */
+section {
+    background-color: #ffffff;
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #0059b3;
+    border-bottom: 2px solid #cce6ff;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+section p, section li {
+    color: #444;
+    font-size: 1rem;
+}
+
+ul {
+    list-style-type: square;
+    margin-left: 25px;
+}
+
+ul li {
+    margin-bottom: 6px;
+}
+
+/* ========== LINKS ========== */
+a {
+    color: #0073e6;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ========== FOOTER ========== */
+footer {
+    text-align: center;
+    background-color: #e3f2fd;
+    color: #004d99;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    border-top: 2px solid #b3e5fc;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 600px) {
+    section {
+        width: 90%;
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 1.6em;
+    }
+}
